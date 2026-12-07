@@ -1,0 +1,30 @@
+Experiment No. 16
+Aim:
+Write a program to print the following star patterns:
+(a) Left-aligned right triangle of stars
+(b) Centered pyramid of stars
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Variables and data types (int)
+3. for loop and Nested for loop
+4. Pattern printing using rows and columns
+5. Relational operators (<=) and Increment operator (++)
+6. printf() function
+
+Sample Output:
+Pattern (a)
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+* * * * * * 
+
+Pattern (b)
+     * 
+    * * 
+   * * * 
+  * * * * 
+ * * * * * 
+* * * * * *

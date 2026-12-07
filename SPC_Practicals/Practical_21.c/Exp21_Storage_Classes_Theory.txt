@@ -1,0 +1,21 @@
+Experiment No. 21
+Aim:
+Experiment with auto, static, register, and extern variables.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Storage classes: auto, static, register, extern
+3. Local and global variables
+4. Variable lifetime and scope
+5. Function declaration and call
+6. for loop and printf() function
+
+Sample Output:
+auto variable a = 10
+register variable r = 20
+extern variable globalVar = 100
+
+Calling counter() three times:
+autoCount = 1, staticCount = 1
+autoCount = 1, staticCount = 2
+autoCount = 1, staticCount = 3

@@ -1,0 +1,22 @@
+Experiment No. 27
+Aim:
+Create a program to add two distances in inch & feet using the concept of structures.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Structure (struct Distance) with members feet and inch
+3. Structure variables and Dot (.) operator
+4. Arithmetic operators (+, -)
+5. Unit conversion (12 inches = 1 foot)
+6. if statement, scanf(), and printf() functions
+
+Sample Output:
+Enter first distance
+Feet: 5
+Inch: 8
+
+Enter second distance
+Feet: 3
+Inch: 7
+
+Sum of distances = 9 feet 3.0 inch

@@ -1,0 +1,25 @@
+Experiment No. 9
+Aim:
+Write a program to evaluate each of the following equations:
+(i)   V = u + at
+(ii)  S = ut + 1/2 at^2
+(iii) T = 2a + sqrt(b) + 9c
+(iv)  H = sqrt(b^2 + p^2)
+
+Concepts Used:
+1. Header files (#include <stdio.h>, #include <math.h>)
+2. Variables and data types (double)
+3. Arithmetic operators and operator precedence
+4. sqrt() function from math.h library (compile with -lm on Linux/GCC if needed)
+5. scanf() and printf() functions (%lf, %.2lf)
+
+Sample Output:
+Enter u, a and t: 10 2 5
+V = u + at = 20.00
+S = ut + 1/2at^2 = 75.00
+
+Enter a, b and c: 2 16 3
+T = 2a + sqrt(b) + 9c = 35.00
+
+Enter b and p: 3 4
+H = sqrt(b^2 + p^2) = 5.00

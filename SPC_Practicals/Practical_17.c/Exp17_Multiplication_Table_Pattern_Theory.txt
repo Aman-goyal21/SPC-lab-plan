@@ -1,0 +1,17 @@
+Experiment No. 17
+Aim:
+Write a program to print the 6x6 multiplication table pattern:
+1   2   3   4   5   6
+2   4   6   8   10  12
+3   6   9   12  15  18
+4   8   12  16  20  24
+5   10  15  20  25  30
+6   12  18  24  30  36
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Variables and data types (int)
+3. for loop and Nested for loop
+4. Arithmetic operator (*)
+5. Formatted output (%-4d) and Escape sequence (\n)
+6. printf() function

@@ -1,0 +1,17 @@
+Experiment No. 10
+Aim:
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Variables and data types (int, char)
+3. scanf() function
+4. Relational operators (>=, <, >) and Logical operator (||)
+5. if-else statement and else-if ladder
+6. switch-case statement and break statement
+7. printf() function
+
+Sample Output:
+Enter marks (0-100): 85
+Grade = B
+Remarks: Excellent

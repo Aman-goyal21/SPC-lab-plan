@@ -1,0 +1,20 @@
+Experiment No. 23
+Aim:
+Given an array of integers, find all duplicate elements in the array and count their occurrences.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. One-dimensional array and Array initialization
+3. Nested for loop
+4. if statement and continue statement
+5. Flag (visited) array
+6. Counting occurrences
+7. scanf() and printf() functions
+
+Sample Output:
+Enter the number of elements: 8
+Enter 8 integers: 1 2 3 2 4 1 5 2
+
+Duplicate elements:
+1 appears 2 times
+2 appears 3 times

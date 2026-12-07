@@ -1,0 +1,23 @@
+Experiment No. 15
+Aim:
+Write the following programs using switch case statement:
+(i)  To check that an input alphabet is vowel or consonant.
+(ii) To check whether a number is positive, negative or zero.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Variables and data types (char, int)
+3. scanf() function
+4. switch-case statement with case and default labels
+5. break statement
+6. Relational operators (>, <) and Expression inside switch ((num > 0) - (num < 0))
+7. printf() function
+
+Sample Output:
+----- Vowel or Consonant -----
+Enter an alphabet: e
+e is a vowel
+
+----- Positive, Negative or Zero -----
+Enter a number: -7
+-7 is negative

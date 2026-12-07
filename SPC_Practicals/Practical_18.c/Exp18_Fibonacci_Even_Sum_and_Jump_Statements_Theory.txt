@@ -1,0 +1,24 @@
+Experiment No. 18
+Aim:
+Write programs for:
+(a) Printing first 10 Fibonacci numbers
+(b) Sum of even numbers till N
+(c) Use break, continue, and goto in a loop
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Variables and data types (int)
+3. scanf() function and for loop
+4. Arithmetic operators (+, +=) and if statement
+5. break statement, continue statement, and goto statement with label
+6. printf() function
+
+Sample Output:
+(a) First 10 Fibonacci numbers: 0 1 1 2 3 5 8 13 21 34
+
+(b) Enter N: 10
+Sum of even numbers till 10 = 30
+
+(c) Using break: 1 2 3 4 5 
+    Using continue: 1 2 3 4 6 7 8 9 10 
+    Using goto: 1 2 3 4 5

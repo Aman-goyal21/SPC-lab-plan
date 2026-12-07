@@ -1,0 +1,18 @@
+Experiment No. 3
+Aim:
+Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Preprocessor directive
+3. Macro (#define)
+4. Symbolic constants (PI, MAX)
+5. Macro with arguments (SQUARE(x))
+6. Single-line comments (//)
+7. Multi-line comments (/* */)
+8. printf() function and main() function
+
+Sample Output:
+Value of PI = 3.14159
+Value of MAX = 100
+Area of circle = 78.54

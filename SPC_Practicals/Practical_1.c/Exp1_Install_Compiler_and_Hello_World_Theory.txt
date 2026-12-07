@@ -1,0 +1,34 @@
+Experiment No. 1
+Aim:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program. Understand program structure, preprocessors, and compilation flow.
+
+Concepts Used:
+1. Compiler (GCC): Converts C source code into machine code that the computer can understand. GCC is a free C compiler.
+2. IDE/Code Editor (VS Code): A tool to write, edit and run code. With the C/C++ extension it gives code suggestions, error highlighting and a built-in terminal.
+3. Program Structure: A C program has a header file section, the main() function, statements inside { } and return 0; at the end.
+4. Preprocessor Directive: #include <stdio.h> is processed before compilation. It adds the library needed for printf().
+5. printf() Function: Displays output on the screen. \n moves the cursor to a new line.
+6. Compilation Flow: Source code (.c) -> Preprocessor -> Compiler -> Assembler -> Linker -> Executable file (.exe) -> Run.
+
+Installation & Setup Steps:
+Step 1: Install VS Code
+1. Go to code.visualstudio.com, download the installer for your system, and run it with default settings.
+2. Open VS Code after installation.
+
+Step 2: Install the GCC Compiler (MinGW-w64)
+1. Go to msys2.org and download the MSYS2 installer. Run it with default settings.
+2. Open the MSYS2 UCRT64 terminal and run:
+   pacman -S mingw-w64-ucrt-x86_64-gcc
+3. Add C:\msys64\ucrt64\bin to the system Environment Variables Path.
+4. Verify in Command Prompt using: gcc --version
+
+Step 3: Install C/C++ Extension in VS Code
+1. Open Extensions (Ctrl+Shift+X), search for "C/C++", and install the Microsoft extension.
+
+Step 4 & 5: Create, Compile, and Run
+1. Create a folder (e.g., C_Programs) and a file named hello.c.
+2. Compile using: gcc hello.c -o hello
+3. Run using: ./hello (or .\hello on Windows)
+
+Sample Output:
+Hello, World!

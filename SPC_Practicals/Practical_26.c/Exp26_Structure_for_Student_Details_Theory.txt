@@ -1,0 +1,20 @@
+Experiment No. 26
+Aim:
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Structure (struct Student) and Structure members
+3. Structure variable and Array of structures
+4. Accessing members using dot (.) operator
+5. Character array (string) inside structure
+6. for loop, scanf(), and printf() functions
+
+Sample Output:
+Enter the number of students: 3
+...
+----- Student Details -----
+Roll No Name        Marks
+1       xyz         85.50
+2       Riya        90.00
+3       Karan       78.00

@@ -1,0 +1,20 @@
+Experiment No. 5
+Aim:
+Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+Concepts Used:
+1. Variables and Data types (int, float, char)
+2. Constants (const keyword)
+3. Variable declaration and initialization
+4. Naming conventions (identifiers)
+5. Local variable vs Global variable
+6. Block scope of variables
+7. printf() function and format specifiers (%d, %f, %c)
+
+Sample Output:
+Age = 18
+Height = 5.8
+Grade = A
+Value of PI = 3.14159
+Global variable = 10
+Local variable inside block = 50

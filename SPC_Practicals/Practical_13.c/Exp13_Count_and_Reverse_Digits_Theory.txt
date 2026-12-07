@@ -1,0 +1,17 @@
+Experiment No. 13
+Aim:
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Variables and data types (int)
+3. scanf() function
+4. while loop
+5. Arithmetic operators (%, /, *, +)
+6. Increment operator (++) and Assignment operator (=)
+7. printf() function
+
+Sample Output:
+Enter a number: 12345
+Number of digits = 5
+Reverse of the number = 54321

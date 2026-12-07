@@ -1,0 +1,28 @@
+Experiment No. 7
+Aim:
+Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Variables and data types (int)
+3. Arithmetic operators (+, -, *, /, %)
+4. Relational operators (==, !=, >, <, >=, <=)
+5. Logical operators (&&, ||, !)
+6. Assignment operators (=, +=, -=, *=, /=, %=)
+7. Increment and decrement operators (++, --)
+8. Bitwise operators (&, |, ^, ~, <<, >>)
+9. printf() function
+
+Sample Output:
+----- Arithmetic Operators -----
+a + b = 13, a - b = 7, a * b = 30, a / b = 3, a % b = 1
+----- Relational Operators -----
+a == b: 0, a != b: 1, a > b: 1, a < b: 0, a >= b: 1, a <= b: 0
+----- Logical Operators -----
+(a > 5 && b < 5): 1, (a > 5 || b > 5): 1, !(a > 5): 0
+----- Assignment Operators -----
+c = 10, c += b: 13, c -= b: 10, c *= b: 30, c /= b: 10, c %= b: 1
+----- Increment and Decrement Operators -----
+x = 5, x++ = 5, After x++: 6, ++x = 7, x-- = 7, After x--: 6, --x = 5
+----- Bitwise Operators -----
+a & b = 2, a | b = 11, a ^ b = 9, ~a = -11, a << 1 = 20, a >> 1 = 5

@@ -1,0 +1,25 @@
+Experiment No. 20
+Aim:
+Write user-defined functions for:
+(a) Calculating factorial
+(b) Checking prime number
+(c) Swapping two numbers
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. User-defined functions, Function prototype, Function call, and Return value
+3. Parameter passing (call by value)
+4. Pointers and Call by reference
+5. for loop and if-else statement
+6. scanf() and printf() functions
+
+Sample Output:
+Enter a number to find factorial: 5
+Factorial of 5 = 120
+
+Enter a number to check prime: 7
+7 is a prime number
+
+Enter two numbers to swap: 10 20
+Before swapping: a = 10, b = 20
+After swapping: a = 20, b = 10

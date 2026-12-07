@@ -1,0 +1,16 @@
+Experiment No. 14
+Aim:
+Implement a program to generate the Fibonacci series.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Variables and data types (int)
+3. scanf() function
+4. for loop
+5. Relational operator (<=)
+6. Arithmetic operator (+) and Assignment operator (=)
+7. printf() function
+
+Sample Output:
+Enter the number of terms: 10
+Fibonacci series: 0 1 1 2 3 5 8 13 21 34

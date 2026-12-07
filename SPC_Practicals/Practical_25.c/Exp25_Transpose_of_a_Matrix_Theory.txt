@@ -1,0 +1,27 @@
+Experiment No. 25
+Aim:
+Use array concept to find transpose of a matrix.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Two-dimensional array
+3. Matrix transpose (T[j][i] = A[i][j])
+4. Row and column indexing
+5. Nested for loop
+6. Escape sequences (\n, \t)
+7. scanf() and printf() functions
+
+Sample Output:
+Enter rows and columns of the matrix: 2 3
+Enter elements of the matrix:
+1 2 3
+4 5 6
+
+Original matrix:
+1   2   3
+4   5   6
+
+Transpose of the matrix:
+1   4
+2   5
+3   6

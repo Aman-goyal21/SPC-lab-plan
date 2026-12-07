@@ -1,0 +1,27 @@
+Experiment No. 22
+Aim:
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. One-dimensional array and Two-dimensional array
+3. Array traversal using for loop and Nested for loop
+4. Total and average calculation
+5. Finding highest and lowest element
+6. Type casting ((float))
+7. Matrix addition
+8. scanf() and printf() functions
+
+Sample Output:
+Enter the number of students: 5
+Enter the marks of 5 students: 85 90 78 66 92
+
+Total marks = 411
+Average marks = 82.20
+Highest marks = 92
+Lowest marks = 66
+
+Sum of the two 3x3 matrices:
+10  10  10
+10  10  10
+10  10  10

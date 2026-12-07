@@ -1,0 +1,17 @@
+Experiment No. 28
+Aim:
+Create a program to add two complex numbers using the concept of structures in C.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Structure (struct Complex) with members real and imag
+3. Structure variables and Dot (.) operator
+4. Arithmetic operator (+)
+5. if-else statement for formatting imaginary sign
+6. scanf() and printf() functions
+
+Sample Output:
+Enter real and imaginary part of first complex number: 3 4
+Enter real and imaginary part of second complex number: 5 6
+
+Sum = 8.0 + 10.0i

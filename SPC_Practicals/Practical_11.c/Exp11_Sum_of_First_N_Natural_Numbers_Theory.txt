@@ -1,0 +1,16 @@
+Experiment No. 11
+Aim:
+Create a program using while loop to print the sum of first n natural numbers.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Variables and data types (int)
+3. scanf() function
+4. while loop
+5. Relational operator (<=)
+6. Assignment operator (+=) and Increment operator (++)
+7. printf() function
+
+Sample Output:
+Enter the value of n: 10
+Sum of first 10 natural numbers = 55

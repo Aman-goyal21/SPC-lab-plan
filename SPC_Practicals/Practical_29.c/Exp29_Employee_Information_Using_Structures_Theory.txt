@@ -1,0 +1,22 @@
+Experiment No. 29
+Aim:
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Structure (struct Employee)
+3. Array of structures (struct Employee emp[5])
+4. Array within structure (float salary[3], char name[30])
+5. Accessing members using dot (.) operator
+6. Nested for loop
+7. Total and average salary calculation
+8. scanf() and printf() functions
+
+Sample Output:
+----- Employee Details -----
+ID      Name            Total Salary    Average Salary
+101     xyz             63000.00        21000.00
+102     Riya            76000.00        25333.33
+103     Karan           55500.00        18500.00
+104     Neha            91000.00        30333.33
+105     Rohit           67500.00        22500.00

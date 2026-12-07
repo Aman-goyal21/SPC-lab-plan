@@ -1,0 +1,16 @@
+Experiment No. 19
+Aim:
+Write a program to display prime numbers between intervals using function.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Function declaration (prototype), Function definition, and Function call
+3. Parameter passing and Return value
+4. for loop and if statement
+5. Modulus operator (%)
+6. scanf() and printf() functions
+
+Sample Output:
+Enter the lower limit: 10
+Enter the upper limit: 50
+Prime numbers between 10 and 50 are: 11 13 17 19 23 29 31 37 41 43 47

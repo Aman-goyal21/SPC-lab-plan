@@ -1,0 +1,23 @@
+Experiment No. 8
+Aim:
+Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Variables and data types (int, float, char)
+3. Ternary (conditional) operator (?:)
+4. Nested ternary operator
+5. Explicit type casting ((float), (int), (char))
+6. scanf() and printf() functions with format specifiers (%d, %f, %c)
+
+Sample Output:
+Enter three numbers: 25 80 40
+Maximum number = 80
+
+----- Type Casting -----
+int to float: 65 -> 65.00
+int to char: 65 -> A
+float to int: 5.75 -> 5
+char to int: B -> 66
+Without casting, 7 / 2 = 3
+With casting, 7 / 2 = 3.50

@@ -1,0 +1,30 @@
+Experiment No. 6
+Aim:
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Concepts Used:
+1. Data types (char, int, float, double)
+2. Type modifiers (short, long, unsigned)
+3. sizeof() operator
+4. Variables and initialization
+5. Arithmetic operators (+, -, *, /, %)
+6. Format specifiers (%zu, %d)
+7. printf() function
+
+Sample Output:
+Size of char = 1 bytes
+Size of short = 2 bytes
+Size of int = 4 bytes
+Size of unsigned int = 4 bytes
+Size of long = 8 bytes
+Size of long long = 8 bytes
+Size of float = 4 bytes
+Size of double = 8 bytes
+Size of long double = 8 bytes (or 16 bytes depending on architecture)
+
+Arithmetic operations on a = 10 and b = 3
+Sum = 13
+Difference = 7
+Product = 30
+Quotient = 3
+Remainder = 1

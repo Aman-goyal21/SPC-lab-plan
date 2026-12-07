@@ -1,0 +1,16 @@
+Experiment No. 12
+Aim:
+Create a program to check whether a number is Armstrong or not using for loop.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. Variables and data types (int)
+3. scanf() function
+4. for loop and Nested for loop
+5. Arithmetic operators (%, /, *, +)
+6. Assignment operators (+=, *=, /=)
+7. if-else statement and printf() function
+
+Sample Output:
+Enter a number: 153
+153 is an Armstrong number
